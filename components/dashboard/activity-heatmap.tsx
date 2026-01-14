@@ -26,12 +26,6 @@ export function ActivityHeatmap({ data }: ActivityHeatmapProps) {
         });
     }
 
-    // Group by weeks (7 days each)
-    const weeks: ActivityDay[][] = [];
-    for (let i = 0; i < days.length; i += 7) {
-        weeks.push(days.slice(i, i + 7));
-    }
-
     // Get color based on XP amount
     const getColor = (xp: number) => {
         if (xp === 0) return 'bg-gray-100 dark:bg-gray-800';
@@ -50,27 +44,11 @@ export function ActivityHeatmap({ data }: ActivityHeatmapProps) {
         return new Date(date).getDay(); // 0=Sun, 1=Mon, ..., 6=Sat
     };
 
-    // Group days by week (starting from Sunday)
-    const weekRows: (ActivityDay | null)[][] = Array(7).fill(null).map(() => []);
-
-    days.forEach(day => {
-        const dayOfWeek = getDayOfWeek(day.date);
-        weekRows[dayOfWeek].push(day);
-    });
-
-    // Get month labels for display
-    const monthLabels: { month: string; startCol: number }[] = [];
-    let currentMonth = '';
-    days.forEach((day, index) => {
-        const month = new Date(day.date).toLocaleDateString('en-US', { month: 'short' });
-        if (month !== currentMonth) {
-            currentMonth = month;
-            const weekIndex = Math.floor(index / 7);
-            monthLabels.push({ month, startCol: weekIndex });
-        }
-    });
-
-    const dayLabels = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    // Group by weeks (7 days each) for simpler rendering
+    const weeks: ActivityDay[][] = [];
+    for (let i = 0; i < days.length; i += 7) {
+        weeks.push(days.slice(i, i + 7));
+    }
 
     return (
         <div className="w-full space-y-4">
@@ -89,45 +67,29 @@ export function ActivityHeatmap({ data }: ActivityHeatmapProps) {
                 </div>
             </div>
 
-            {/* Heatmap - Simplified */}
-            <div className="w-full">
-                {/* Month labels - Desktop only */}
-                <div className="hidden md:flex mb-2 text-xs font-semibold text-gray-500 dark:text-gray-400">
-                    <div className="w-12"></div> {/* Spacer for day labels */}
-                    <div className="flex-1 flex justify-around">
-                        {monthLabels.slice(0, 4).map((label) => (
-                            <span key={label.month}>{label.month}</span>
-                        ))}
-                    </div>
-                </div>
+            {/* Heatmap Grid - Simplified */}
+            <div className="w-full overflow-x-auto">
+                <div className="inline-flex gap-1 min-w-full">
+                    {weeks.map((week, weekIndex) => (
+                        <div key={weekIndex} className="flex flex-col gap-1">
+                            {week.map((day) => (
+                                <div
+                                    key={day.date}
+                                    className="w-3 h-3 sm:w-4 sm:h-4 rounded cursor-pointer relative group"
+                                    title={`${getDayLabel(day.date)}: ${day.xp} XP`}
+                                >
+                                    {/* Actual colored cell */}
+                                    <div className={`w-full h-full rounded ${getColor(day.xp)} transition-all`}></div>
 
-                {/* Grid Container */}
-                <div className="flex gap-3">
-                    {/* Day labels - Desktop only */}
-                    <div className="hidden md:flex flex-col justify-around text-xs font-medium text-gray-500 dark:text-gray-400 w-12 text-right pr-2">
-                        <span>Mon</span>
-                        <span>Wed</span>
-                        <span>Fri</span>
-                    </div>
-
-                    {/* Heatmap Grid */}
-                    <div className="flex-1 grid grid-cols-[repeat(13,minmax(0,1fr))] gap-1 sm:gap-1.5 auto-rows-fr">
-                        {weekRows.flatMap(row => row.filter((day): day is ActivityDay => day !== null)).map((day) => (
-                            <div
-                                key={day.date}
-                                className="aspect-square rounded cursor-pointer relative group"
-                            >
-                                {/* Actual colored cell */}
-                                <div className={`w-full h-full rounded ${getColor(day.xp)} group-hover:brightness-110 group-hover:scale-105 transition-all`}></div>
-
-                                {/* Tooltip */}
-                                <div className="absolute left-1/2 bottom-full -translate-x-1/2 mb-2 px-2 py-1 bg-gray-900 text-white text-xs rounded whitespace-nowrap opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity z-[999] shadow-lg">
-                                    <div className="font-semibold">{day.xp} XP</div>
-                                    <div className="text-gray-300 text-[10px]">{getDayLabel(day.date)}</div>
+                                    {/* Tooltip */}
+                                    <div className="absolute left-1/2 bottom-full -translate-x-1/2 mb-2 px-2 py-1 bg-gray-900 text-white text-xs rounded whitespace-nowrap opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity z-50 shadow-lg">
+                                        <div className="font-semibold">{day.xp} XP</div>
+                                        <div className="text-gray-300 text-[10px]">{getDayLabel(day.date)}</div>
+                                    </div>
                                 </div>
-                            </div>
-                        ))}
-                    </div>
+                            ))}
+                        </div>
+                    ))}
                 </div>
             </div>
 
