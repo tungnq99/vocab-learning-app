@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, Suspense } from 'react';
 import { createClient } from '@/lib/supabase/client';
 import { ListSelector } from '@/components/learn/list-selector';
 import { LearnModeSwitcher } from '@/components/learn/learn-mode-switcher';
@@ -9,7 +9,7 @@ import { Loader2, ArrowLeft, BrainCircuit } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { useUserProfile } from '@/hooks/use-user-profile';
 
-export default function LearnPage() {
+function LearnContent() {
     const router = useRouter();
     const searchParams = useSearchParams();
     const mode = searchParams.get('mode');
@@ -174,5 +174,17 @@ export default function LearnPage() {
                 </div>
             )}
         </div>
+    );
+}
+
+export default function LearnPage() {
+    return (
+        <Suspense fallback={
+            <div className="min-h-[80vh] flex items-center justify-center">
+                <Loader2 className="w-8 h-8 animate-spin text-indigo-600" />
+            </div>
+        }>
+            <LearnContent />
+        </Suspense>
     );
 }
