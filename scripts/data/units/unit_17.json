@@ -1,0 +1,162 @@
+[
+    {
+        "text": "appreciate",
+        "ipa": "\\[əpri:fieit\\]",
+        "pos": "v.",
+        "definition": "To appreciate something is to understand its good qualities.",
+        "example": "I can appreciate the lovely scenery.",
+        "translation": "đánh giá cao, trân trọng"
+    },
+    {
+        "text": "available",
+        "ipa": "\\[əveiləbəl\\]",
+        "pos": "adj.",
+        "definition": "If something is available, it means you can get it.",
+        "example": "There were many seats available in the room.",
+        "translation": "có sẵn"
+    },
+    {
+        "text": "beat",
+        "ipa": "\\[bi:t\\]",
+        "pos": "v.",
+        "definition": "To beat someone means to do better than they do.",
+        "example": "I managed to beat everyone in the race.",
+        "translation": "đánh bại"
+    },
+    {
+        "text": "bright",
+        "ipa": "\\[brait\\]",
+        "pos": "adj.",
+        "definition": "If something is bright, it shows a lot of light.",
+        "example": "The bright light from the explosion hurt my eyes.",
+        "translation": "sáng"
+    },
+    {
+        "text": "celebrate",
+        "ipa": "\\[séləbreit\\]",
+        "pos": "v.",
+        "definition": "To celebrate is to do something to show that an event is special.",
+        "example": "We all celebrated when we heard the great news.",
+        "translation": "ăn mừng, kỷ niệm"
+    },
+    {
+        "text": "determine",
+        "ipa": "\\[dite:rmin\\]",
+        "pos": "v.",
+        "definition": "To determine means to choose or make a decision.",
+        "example": "He tried to determine which one to eat first.",
+        "translation": "xác định, quyết định"
+    },
+    {
+        "text": "disappear",
+        "ipa": "\\[disəpíər\\]",
+        "pos": "v.",
+        "definition": "To disappear means to go away or not be seen.",
+        "example": "The top of the building is disappearing in the clouds.",
+        "translation": "biến mất"
+    },
+    {
+        "text": "else",
+        "ipa": "\\[els\\]",
+        "pos": "adj.",
+        "definition": "If you talk about something else, you talk about something different.",
+        "example": "I wanted a bike for my birthday, but I got something else.",
+        "translation": "khác, nữa"
+    },
+    {
+        "text": "fair",
+        "ipa": "\\[fɛər\\]",
+        "pos": "adj.",
+        "definition": "Fair describes treating someone in a way that is reasonable or right.",
+        "example": "He sold me his car for a fair price.",
+        "translation": "công bằng, hợp lý"
+    },
+    {
+        "text": "flow",
+        "ipa": "\\[flou\\]",
+        "pos": "v.",
+        "definition": "To flow is to move easily and continuously in one direction.",
+        "example": "The water flowed over the rocks and into the lake.",
+        "translation": "chảy"
+    },
+    {
+        "text": "forward",
+        "ipa": "\\[fó:rwə:rd\\]",
+        "pos": "adv.",
+        "definition": "If you move forward, you move in the direction in front of you.",
+        "example": "When he saw his mother, the baby crawled forward to her.",
+        "translation": "về phía trước"
+    },
+    {
+        "text": "hill",
+        "ipa": "\\[hil\\]",
+        "pos": "n.",
+        "definition": "A hill is a round area of land. It is higher than the land around it.",
+        "example": "The sun was rising above the green hills.",
+        "translation": "đồi"
+    },
+    {
+        "text": "level",
+        "ipa": "\\[lēvəl\\]",
+        "pos": "n.",
+        "definition": "A level is a point on a scale that measures something.",
+        "example": "Please check the level of the temperature.",
+        "translation": "mức độ, cấp độ"
+    },
+    {
+        "text": "lone",
+        "ipa": "\\[loun\\]",
+        "pos": "adj.",
+        "definition": "If someone or something is lone, they are the only one of that kind.",
+        "example": "A lone man walked along the street.",
+        "translation": "đơn độc, một mình"
+    },
+    {
+        "text": "puddle",
+        "ipa": "\\[pádl\\]",
+        "pos": "n.",
+        "definition": "A puddle is a pool of liquid on the ground.",
+        "example": "When the ice melted, it formed a puddle.",
+        "translation": "vũng nước"
+    },
+    {
+        "text": "response",
+        "ipa": "\\[rispáns\\]",
+        "pos": "n.",
+        "definition": "A response is the answer to a question.",
+        "example": "He asked if I was sad. My response was \"No.\"",
+        "translation": "sự phản hồi, câu trả lời"
+    },
+    {
+        "text": "season",
+        "ipa": "\\[sí:zən\\]",
+        "pos": "n.",
+        "definition": "A season is a time of the year: spring, summer, fall or winter.",
+        "example": "Fall is a warm season, while winter is very cold.",
+        "translation": "mùa"
+    },
+    {
+        "text": "solution",
+        "ipa": "\\[səlu:fən\\]",
+        "pos": "n.",
+        "definition": "A solution is a way to solve a problem.",
+        "example": "There are many problems. We need solutions!",
+        "translation": "giải pháp"
+    },
+    {
+        "text": "waste",
+        "ipa": "\\[weist\\]",
+        "pos": "v.",
+        "definition": "To waste means to carelessly use something all up.",
+        "example": "Turn off the water so you don't waste it.",
+        "translation": "lãng phí"
+    },
+    {
+        "text": "whether",
+        "ipa": "\\[hweðər\\]",
+        "pos": "conj.",
+        "definition": "You use whether when you must choose between two things.",
+        "example": "I could not decide whether to go left or right.",
+        "translation": "liệu rằng (hay không)"
+    }
+]

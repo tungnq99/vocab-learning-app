@@ -1,0 +1,162 @@
+[
+    {
+        "text": "associate",
+        "ipa": "\\[əsõufieit\\]",
+        "pos": "v.",
+        "definition": "To associate means to connect something with a person or thing.",
+        "example": "Most people associate birthday parties with having fun.",
+        "translation": "liên tưởng, liên kết"
+    },
+    {
+        "text": "environment",
+        "ipa": "\\[invaiərənmənt\\]",
+        "pos": "n.",
+        "definition": "The environment is the place where people work or live.",
+        "example": "Keeping our environment clean is important to our health.",
+        "translation": "môi trường"
+    },
+    {
+        "text": "factory",
+        "ipa": "\\[fæktəri\\]",
+        "pos": "n.",
+        "definition": "A factory is a building where things are made or put together.",
+        "example": "We have only one factory in our town.",
+        "translation": "nhà máy"
+    },
+    {
+        "text": "feature",
+        "ipa": "\\[fi:tfər\\]",
+        "pos": "n.",
+        "definition": "A feature is an important part of something.",
+        "example": "The cell phone has many features.",
+        "translation": "đặc điểm, tính năng"
+    },
+    {
+        "text": "instance",
+        "ipa": "\\[instəns\\]",
+        "pos": "n.",
+        "definition": "An instance is an example of something.",
+        "example": "I have never experienced an instance of hate. Have you?",
+        "translation": "ví dụ, trường hợp"
+    },
+    {
+        "text": "involve",
+        "ipa": "\\[invålv\\]",
+        "pos": "v.",
+        "definition": "To involve means to be actively taking part in something.",
+        "example": "The whole family was involved in playing the game.",
+        "translation": "liên quan, tham gia"
+    },
+    {
+        "text": "medicine",
+        "ipa": "\\[médəsən\\]",
+        "pos": "n.",
+        "definition": "Medicine is something you take to feel better or treat an illness.",
+        "example": "The doctor gave me medicine for my cold.",
+        "translation": "thuốc"
+    },
+    {
+        "text": "mix",
+        "ipa": "\\[miks\\]",
+        "pos": "n.",
+        "definition": "A mix is different things put together.",
+        "example": "The green mix we made in science class spilled onto the table.",
+        "translation": "hỗn hợp, sự pha trộn"
+    },
+    {
+        "text": "organize",
+        "ipa": "\\[5:rgənaiz\\]",
+        "pos": "v.",
+        "definition": "To organize is to plan or get ready for an event.",
+        "example": "Make a list to help you organize the things you need.",
+        "translation": "tổ chức"
+    },
+    {
+        "text": "period",
+        "ipa": "\\[píəriəd\\]",
+        "pos": "n.",
+        "definition": "A period is an amount of time when something happens.",
+        "example": "In one period in Europe, there were many knights.",
+        "translation": "khoảng thời gian, thời kỳ"
+    },
+    {
+        "text": "populate",
+        "ipa": "\\[påpjəlèit\\]",
+        "pos": "v.",
+        "definition": "If people populate an area, they live there.",
+        "example": "Billions of people populate the Earth.",
+        "translation": "cư trú, sinh sống"
+    },
+    {
+        "text": "produce",
+        "ipa": "\\[prǝd/u:s\\]",
+        "pos": "v.",
+        "definition": "To produce something is to make or grow it.",
+        "example": "This tree produces apples every year.",
+        "translation": "sản xuất, tạo ra"
+    },
+    {
+        "text": "range",
+        "ipa": "\\[reindz\\]",
+        "pos": "n.",
+        "definition": "A range is a number or a set of similar things.",
+        "example": "I saw a range of cars to choose from.",
+        "translation": "phạm vi, dãy"
+    },
+    {
+        "text": "recognize",
+        "ipa": "\\[rékəgnaiz\\]",
+        "pos": "v.",
+        "definition": "To recognize something is to know it because you have seen it before.",
+        "example": "I recognized an old friend from many years ago.",
+        "translation": "nhận ra"
+    },
+    {
+        "text": "regular",
+        "ipa": "\\[regjələ:r\\]",
+        "pos": "adj.",
+        "definition": "If something is regular, it happens often and in equal amounts of time.",
+        "example": "Our regular lunch time is around noon.",
+        "translation": "thường xuyên, đều đặn"
+    },
+    {
+        "text": "sign",
+        "ipa": "\\[sain\\]",
+        "pos": "n.",
+        "definition": "A sign is a notice giving information, directions, a warning, etc.",
+        "example": "The sign indicated that today would be a bad day.",
+        "translation": "dấu hiệu, biển báo"
+    },
+    {
+        "text": "tip",
+        "ipa": "\\[tip\\]",
+        "pos": "n.",
+        "definition": "A tip is a pointed end of something.",
+        "example": "The tip of his pen was very sharp.",
+        "translation": "đầu, chóp"
+    },
+    {
+        "text": "tradition",
+        "ipa": "\\[trədilən\\]",
+        "pos": "n.",
+        "definition": "A tradition is something people have been doing for a long time.",
+        "example": "Marriage is a tradition all over the world.",
+        "translation": "truyền thống"
+    },
+    {
+        "text": "trash",
+        "ipa": "\\[træs\\]",
+        "pos": "n.",
+        "definition": "Trash is waste material or unwanted or worthless things.",
+        "example": "Please take out the trash; it smells bad.",
+        "translation": "rác"
+    },
+    {
+        "text": "wide",
+        "ipa": "\\[waid\\]",
+        "pos": "adj.",
+        "definition": "If something is wide, it is large from side to side.",
+        "example": "The door was as wide as my arms.",
+        "translation": "rộng"
+    }
+]

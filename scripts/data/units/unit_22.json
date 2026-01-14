@@ -1,0 +1,162 @@
+[
+    {
+        "text": "actual",
+        "ipa": "\\[æktfuǝl\\]",
+        "pos": "adj.",
+        "definition": "Actual means that something is real or true.",
+        "example": "This is the actual sword that the King owned, not a fake one.",
+        "translation": "thực tế, có thật"
+    },
+    {
+        "text": "amaze",
+        "ipa": "\\[əmeiz\\]",
+        "pos": "v.",
+        "definition": "To amaze someone is to surprise them very much.",
+        "example": "The news in the paper amazed Jack.",
+        "translation": "làm kinh ngạc"
+    },
+    {
+        "text": "charge",
+        "ipa": "\\[tja:rdz\\]",
+        "pos": "n.",
+        "definition": "A charge is the price to pay for something.",
+        "example": "The charge for the shirts was $15.00.",
+        "translation": "phí, tiền phải trả"
+    },
+    {
+        "text": "comfort",
+        "ipa": "\\[kimfərt\\]",
+        "pos": "v.",
+        "definition": "To comfort someone means to make them feel better.",
+        "example": "I wanted to comfort my friend after I heard the bad news.",
+        "translation": "an ủi, làm khuây khỏa"
+    },
+    {
+        "text": "contact",
+        "ipa": "\\[kəntækt\\]",
+        "pos": "v.",
+        "definition": "To contact someone is to speak or write to them.",
+        "example": "I contacted Sue about my party.",
+        "translation": "liên lạc"
+    },
+    {
+        "text": "customer",
+        "ipa": "\\[kistəmər\\]",
+        "pos": "n.",
+        "definition": "A customer is a person who buys something at a store.",
+        "example": "The customer put a few items in a bag.",
+        "translation": "khách hàng"
+    },
+    {
+        "text": "deliver",
+        "ipa": "\\[diliver\\]",
+        "pos": "v.",
+        "definition": "To deliver something is to take it from one place to another.",
+        "example": "The man delivered Chinese food to my house.",
+        "translation": "giao hàng, phân phát"
+    },
+    {
+        "text": "earn",
+        "ipa": "\\[əm\\]",
+        "pos": "v.",
+        "definition": "To earn means to get money for the work you do.",
+        "example": "He earns his living as a chef in a great restaurant.",
+        "translation": "kiếm tiền"
+    },
+    {
+        "text": "gate",
+        "ipa": "\\[geit\\]",
+        "pos": "n.",
+        "definition": "A gate is a type of door. Gates are usually made of metal or wood.",
+        "example": "We want to put up a wooden gate around our house.",
+        "translation": "cổng"
+    },
+    {
+        "text": "include",
+        "ipa": "\\[inklů:d\\]",
+        "pos": "v.",
+        "definition": "To include something means to have it as part of a group.",
+        "example": "Does this meal include a soft drink?",
+        "translation": "bao gồm"
+    },
+    {
+        "text": "manage",
+        "ipa": "\\[mænidz\\]",
+        "pos": "v.",
+        "definition": "To manage something means to control or be in charge of it.",
+        "example": "I had to manage the meeting myself.",
+        "translation": "quản lý, điều hành"
+    },
+    {
+        "text": "mystery",
+        "ipa": "\\[místəri\\]",
+        "pos": "n.",
+        "definition": "A mystery is something that is difficult to understand or explain.",
+        "example": "The path on the map was a complete mystery to me.",
+        "translation": "bí ẩn"
+    },
+    {
+        "text": "occur",
+        "ipa": "\\[əkéir\\]",
+        "pos": "v.",
+        "definition": "To occur means to happen.",
+        "example": "When did the thunderstorm occur?",
+        "translation": "xảy ra"
+    },
+    {
+        "text": "opposite",
+        "ipa": "\\[ápəzit\\]",
+        "pos": "n.",
+        "definition": "If A is the opposite of B, A is completely different from B.",
+        "example": "The opposite of black is white.",
+        "translation": "đối diện, trái ngược"
+    },
+    {
+        "text": "plate",
+        "ipa": "\\[pleit\\]",
+        "pos": "n.",
+        "definition": "A plate is a flat round thing that you put food on.",
+        "example": "I put my plate down so I could put some food on it.",
+        "translation": "cái đĩa"
+    },
+    {
+        "text": "receive",
+        "ipa": "\\[risi:v\\]",
+        "pos": "v.",
+        "definition": "To receive something is to get it.",
+        "example": "I received a present on my birthday.",
+        "translation": "nhận"
+    },
+    {
+        "text": "reward",
+        "ipa": "\\[riwo:rd\\]",
+        "pos": "n.",
+        "definition": "A reward is something given in exchange for good behavior or work.",
+        "example": "He was given a reward for his excellent performance.",
+        "translation": "phần thưởng"
+    },
+    {
+        "text": "set",
+        "ipa": "\\[set\\]",
+        "pos": "v.",
+        "definition": "To set something is to put it somewhere.",
+        "example": "Please set the dice down on the table.",
+        "translation": "đặt, để"
+    },
+    {
+        "text": "steal",
+        "ipa": "\\[sti:l\\]",
+        "pos": "v.",
+        "definition": "To steal is to take something that is not yours.",
+        "example": "The men tried to steal money from the bank.",
+        "translation": "trộm, ăn cắp"
+    },
+    {
+        "text": "thief",
+        "ipa": "\\[ei:f\\]",
+        "pos": "n.",
+        "definition": "A thief is someone who quietly takes things that do not belong to them.",
+        "example": "A thief broke into our home and took my mother's jewelry.",
+        "translation": "kẻ trộm"
+    }
+]

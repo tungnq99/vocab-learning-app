@@ -1,0 +1,162 @@
+[
+    {
+        "text": "blood",
+        "ipa": "\\[blad\\]",
+        "pos": "n.",
+        "definition": "Blood is the red liquid in your body.",
+        "example": "I cut my finger and got blood on my shirt.",
+        "translation": "máu"
+    },
+    {
+        "text": "burn",
+        "ipa": "\\[bə:rn\\]",
+        "pos": "v.",
+        "definition": "To burn something is to set it on fire.",
+        "example": "I burned some wood in the camp fire.",
+        "translation": "đốt cháy"
+    },
+    {
+        "text": "cell",
+        "ipa": "\\[sel\\]",
+        "pos": "n.",
+        "definition": "A cell is a small room where a person is locked in.",
+        "example": "The jail cell was very small.",
+        "translation": "phòng giam"
+    },
+    {
+        "text": "contain",
+        "ipa": "\\[kəntein\\]",
+        "pos": "v.",
+        "definition": "To contain something is to have it inside.",
+        "example": "The mailbox contained a letter.",
+        "translation": "chứa, bao gồm"
+    },
+    {
+        "text": "correct",
+        "ipa": "\\[kərekt\\]",
+        "pos": "adj.",
+        "definition": "To be correct is to be right.",
+        "example": "All of my answers on the test were correct.",
+        "translation": "đúng"
+    },
+    {
+        "text": "crop",
+        "ipa": "\\[krap\\]",
+        "pos": "n.",
+        "definition": "A crop is food that a farmer grows.",
+        "example": "Wheat is a crop that is made into bread.",
+        "translation": "vụ mùa, cây trồng"
+    },
+    {
+        "text": "demand",
+        "ipa": "\\[dimænd\\]",
+        "pos": "v.",
+        "definition": "To demand something is to say strongly that you want it.",
+        "example": "The workers demanded to be paid more money.",
+        "translation": "yêu cầu, đòi hỏi"
+    },
+    {
+        "text": "equal",
+        "ipa": "\\[i:kwəl\\]",
+        "pos": "adj.",
+        "definition": "To be equal is to be the same.",
+        "example": "Both students are equal in age.",
+        "translation": "bằng nhau"
+    },
+    {
+        "text": "feed",
+        "ipa": "\\[fi:d\\]",
+        "pos": "v.",
+        "definition": "To feed is to give food.",
+        "example": "Mother feeds my baby brother everyday.",
+        "translation": "cho ăn"
+    },
+    {
+        "text": "hole",
+        "ipa": "\\[houl\\]",
+        "pos": "n.",
+        "definition": "A hole is an opening in something.",
+        "example": "The man was going to jump into the hole in the ice.",
+        "translation": "cái lỗ"
+    },
+    {
+        "text": "increase",
+        "ipa": "\\[inkri:s\\]",
+        "pos": "v.",
+        "definition": "To increase something is to make it larger or more.",
+        "example": "They've increased the price of gas by 15 cents!",
+        "translation": "tăng lên"
+    },
+    {
+        "text": "lord",
+        "ipa": "\\[lɔ:rd\\]",
+        "pos": "n.",
+        "definition": "Long ago, a lord was a man in charge of a town.",
+        "example": "The lord of the town was not kind.",
+        "translation": "lãnh chúa"
+    },
+    {
+        "text": "owe",
+        "ipa": "\\[ou\\]",
+        "pos": "v.",
+        "definition": "To owe is to have to pay or give back something received from another.",
+        "example": "I owed him twenty dollars, so I paid him back.",
+        "translation": "nợ"
+    },
+    {
+        "text": "position",
+        "ipa": "\\[pəzifən\\]",
+        "pos": "n.",
+        "definition": "A position is the way something is placed.",
+        "example": "How can you sit in that position?",
+        "translation": "vị trí, tư thế"
+    },
+    {
+        "text": "raise",
+        "ipa": "\\[reiz\\]",
+        "pos": "v.",
+        "definition": "To raise something is to lift it up.",
+        "example": "We had to work together to raise the last piece.",
+        "translation": "nâng lên, giơ lên"
+    },
+    {
+        "text": "responsible",
+        "ipa": "\\[rispänsəbəl\\]",
+        "pos": "adj.",
+        "definition": "If a person is responsible, they do the right things.",
+        "example": "I try to be responsible and save money.",
+        "translation": "có trách nhiệm"
+    },
+    {
+        "text": "sight",
+        "ipa": "\\[sait\\]",
+        "pos": "n.",
+        "definition": "A sight is something interesting to see.",
+        "example": "I saw the pyramids of Egypt. What a sight!",
+        "translation": "cảnh tượng"
+    },
+    {
+        "text": "spot",
+        "ipa": "\\[spat\\]",
+        "pos": "n.",
+        "definition": "A spot is a place where something happens.",
+        "example": "The kitchen is a good spot to eat meals.",
+        "translation": "địa điểm"
+    },
+    {
+        "text": "structure",
+        "ipa": "\\[striktfə:r\\]",
+        "pos": "n.",
+        "definition": "A structure is a building.",
+        "example": "They just built a beautiful new structure downtown.",
+        "translation": "công trình, cấu trúc"
+    },
+    {
+        "text": "whole",
+        "ipa": "\\[houl\\]",
+        "pos": "adj.",
+        "definition": "Whole means all of something.",
+        "example": "I ate the whole pie. We don't have any more.",
+        "translation": "toàn bộ, cả"
+    }
+]

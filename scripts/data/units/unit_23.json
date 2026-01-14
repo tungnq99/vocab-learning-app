@@ -1,0 +1,162 @@
+[
+    {
+        "text": "advance",
+        "ipa": "\\[ədvæns\\]",
+        "pos": "v.",
+        "definition": "To advance is to go forward.",
+        "example": "He advanced up the ladder slowly.",
+        "translation": "tiến lên, đi về phía trước"
+    },
+    {
+        "text": "athlete",
+        "ipa": "\\[æeli:t\\]",
+        "pos": "n.",
+        "definition": "An athlete is a person who plays sports.",
+        "example": "Some athletes can play many sports very well.",
+        "translation": "vận động viên"
+    },
+    {
+        "text": "average",
+        "ipa": "\\[ævəridz\\]",
+        "pos": "adj.",
+        "definition": "If something is average, it is at a normal level.",
+        "example": "I'm not rich or poor; I'm average.",
+        "translation": "trung bình"
+    },
+    {
+        "text": "behavior",
+        "ipa": "\\[biheivjər\\]",
+        "pos": "n.",
+        "definition": "Your behavior is the way you act.",
+        "example": "Their behavior was good this semester. They didn't cause trouble.",
+        "translation": "hành vi, cách cư xử"
+    },
+    {
+        "text": "behind",
+        "ipa": "\\[bihaind\\]",
+        "pos": "prep.",
+        "definition": "Behind means to be at the back of something.",
+        "example": "The little girl was hiding behind a tree.",
+        "translation": "phía sau"
+    },
+    {
+        "text": "course",
+        "ipa": "\\[kɔ:rs\\]",
+        "pos": "n.",
+        "definition": "A course is a class in school.",
+        "example": "I took a P.E. course in school this year.",
+        "translation": "khóa học, lớp học"
+    },
+    {
+        "text": "lower",
+        "ipa": "\\[lõuər\\]",
+        "pos": "v.",
+        "definition": "To lower something is to make it go down.",
+        "example": "The chart shows how his production has lowered over the year.",
+        "translation": "hạ xuống, làm thấp đi"
+    },
+    {
+        "text": "match",
+        "ipa": "\\[mæt\\]",
+        "pos": "v.",
+        "definition": "To match is to be the same or similar.",
+        "example": "The two shoes matched. They looked the same.",
+        "translation": "phù hợp, tương xứng"
+    },
+    {
+        "text": "member",
+        "ipa": "\\[membər\\]",
+        "pos": "n.",
+        "definition": "A member is a person who is part of a group.",
+        "example": "Julie is the newest member of our team.",
+        "translation": "thành viên"
+    },
+    {
+        "text": "mental",
+        "ipa": "\\[menti\\]",
+        "pos": "adj.",
+        "definition": "If something is mental, it has to do with your mind.",
+        "example": "I made a mental picture of the room.",
+        "translation": "thuộc về tinh thần, trí óc"
+    },
+    {
+        "text": "passenger",
+        "ipa": "\\[pæsəndzər\\]",
+        "pos": "n.",
+        "definition": "A passenger is a person who rides in a car, train, or airplane.",
+        "example": "One passenger was standing in the subway train.",
+        "translation": "hành khách"
+    },
+    {
+        "text": "personality",
+        "ipa": "\\[pərsənæləti\\]",
+        "pos": "n.",
+        "definition": "Your personality is what you are like and how you behave.",
+        "example": "John has a bad personality.",
+        "translation": "tính cách"
+    },
+    {
+        "text": "poem",
+        "ipa": "\\[pouim\\]",
+        "pos": "n.",
+        "definition": "A poem is a short kind of writing.",
+        "example": "William Shakespeare wrote many poems.",
+        "translation": "bài thơ"
+    },
+    {
+        "text": "pole",
+        "ipa": "\\[poul\\]",
+        "pos": "n.",
+        "definition": "A pole is a long thin stick made of wood or metal that supports things.",
+        "example": "The flag was hanging from the flag pole.",
+        "translation": "cái cột, cái sào"
+    },
+    {
+        "text": "remove",
+        "ipa": "\\[rimu:v\\]",
+        "pos": "v.",
+        "definition": "To remove something is to take it away.",
+        "example": "I removed the nail from the board.",
+        "translation": "loại bỏ, di chuyển"
+    },
+    {
+        "text": "safety",
+        "ipa": "\\[séifti\\]",
+        "pos": "n.",
+        "definition": "Safety means to be the condition of being safe and free from danger.",
+        "example": "For his own safety, he was placed in a car seat.",
+        "translation": "sự an toàn"
+    },
+    {
+        "text": "shoot",
+        "ipa": "\\[fu:t\\]",
+        "pos": "v.",
+        "definition": "To shoot is to fire something like a bullet at someone or something.",
+        "example": "The hunter raised his gun to shoot at the target.",
+        "translation": "bắn"
+    },
+    {
+        "text": "sound",
+        "ipa": "\\[saund\\]",
+        "pos": "v.",
+        "definition": "To sound means to make a noise.",
+        "example": "The alarm clock sounded and woke us all up.",
+        "translation": "phát ra âm thanh, có vẻ"
+    },
+    {
+        "text": "swim",
+        "ipa": "\\[swim\\]",
+        "pos": "v.",
+        "definition": "To swim is to move through water.",
+        "example": "I love to swim in the ocean.",
+        "translation": "bơi"
+    },
+    {
+        "text": "web",
+        "ipa": "\\[web\\]",
+        "pos": "n.",
+        "definition": "A web is a home made by a spider.",
+        "example": "Mom cleaned the spider webs out of the garage.",
+        "translation": "mạng nhện"
+    }
+]

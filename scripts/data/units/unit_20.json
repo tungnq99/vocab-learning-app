@@ -1,0 +1,162 @@
+[
+    {
+        "text": "achieve",
+        "ipa": "\\[əti:v\\]",
+        "pos": "v.",
+        "definition": "To achieve something is to successfully do it after trying hard.",
+        "example": "I was happy that I could achieve my goal.",
+        "translation": "đạt được"
+    },
+    {
+        "text": "advise",
+        "ipa": "\\[ədvaiz\\]",
+        "pos": "v.",
+        "definition": "To advise someone is to tell them what to do.",
+        "example": "My mother often advises people about their money.",
+        "translation": "khuyên bảo"
+    },
+    {
+        "text": "already",
+        "ipa": "\\[o:lredi\\]",
+        "pos": "adv.",
+        "definition": "If something happens already, it happens before a certain time.",
+        "example": "It is already time for the movie to start. Let's go in.",
+        "translation": "đã rồi, trước đó"
+    },
+    {
+        "text": "basic",
+        "ipa": "\\[bēisik\\]",
+        "pos": "adj.",
+        "definition": "If something is basic, it is very simple or easy.",
+        "example": "I learned some basic English skills in school today.",
+        "translation": "cơ bản, đơn giản"
+    },
+    {
+        "text": "bit",
+        "ipa": "\\[bit\\]",
+        "pos": "n.",
+        "definition": "A bit is a small amount of something.",
+        "example": "I ate a bit of chocolate before I went to bed.",
+        "translation": "một chút, một ít"
+    },
+    {
+        "text": "consider",
+        "ipa": "\\[kənsidər\\]",
+        "pos": "v.",
+        "definition": "To consider something means to think about it.",
+        "example": "Pete didn't like his job. He considered getting a new one.",
+        "translation": "xem xét, cân nhắc"
+    },
+    {
+        "text": "destroy",
+        "ipa": "\\[distrói\\]",
+        "pos": "v.",
+        "definition": "To destroy means to damage something so badly that it cannot be used.",
+        "example": "The glass was destroyed.",
+        "translation": "phá hủy"
+    },
+    {
+        "text": "entertain",
+        "ipa": "\\[entertein\\]",
+        "pos": "v.",
+        "definition": "To entertain someone is to do something that they enjoy.",
+        "example": "The clown entertained the kids at the party.",
+        "translation": "giải trí"
+    },
+    {
+        "text": "extra",
+        "ipa": "\\[ekstrə\\]",
+        "pos": "adj.",
+        "definition": "If something is extra, it is more than what is needed.",
+        "example": "The squirrel had extra nuts for the winter.",
+        "translation": "thêm, phụ"
+    },
+    {
+        "text": "goal",
+        "ipa": "\\[goul\\]",
+        "pos": "n.",
+        "definition": "A goal is something you work toward.",
+        "example": "Her goal was to become a doctor.",
+        "translation": "mục tiêu"
+    },
+    {
+        "text": "lie",
+        "ipa": "\\[lai\\]",
+        "pos": "v.",
+        "definition": "To lie is to say or write something untrue to deceive someone.",
+        "example": "Whenever Pinocchio lied to his father, his nose grew.",
+        "translation": "nói dối"
+    },
+    {
+        "text": "meat",
+        "ipa": "\\[mi:t\\]",
+        "pos": "n.",
+        "definition": "Meat is food made of animals.",
+        "example": "This piece of meat I'm eating tastes very good.",
+        "translation": "thịt"
+    },
+    {
+        "text": "opinion",
+        "ipa": "\\[əpinjən\\]",
+        "pos": "n.",
+        "definition": "An opinion is a thought about a person or a thing.",
+        "example": "Meg told me her opinion of my story. She said it was not funny.",
+        "translation": "ý kiến"
+    },
+    {
+        "text": "real",
+        "ipa": "\\[ri:əl\\]",
+        "pos": "adj.",
+        "definition": "If something is real, it actually exists.",
+        "example": "The handbag has a stamp on it, so it's real.",
+        "translation": "thật, có thật"
+    },
+    {
+        "text": "reflect",
+        "ipa": "\\[riflékt\\]",
+        "pos": "v.",
+        "definition": "To reflect is when a surface sends back light, heat, sound or an image.",
+        "example": "Her face was reflected on the smooth glass.",
+        "translation": "phản chiếu"
+    },
+    {
+        "text": "regard",
+        "ipa": "\\[rigard\\]",
+        "pos": "v.",
+        "definition": "To regard someone or something is to think of them in a certain way.",
+        "example": "The boy regarded the girl as a good friend.",
+        "translation": "coi như, đánh giá"
+    },
+    {
+        "text": "serve",
+        "ipa": "\\[sə:rv\\]",
+        "pos": "v.",
+        "definition": "To serve someone is to give them food or drinks.",
+        "example": "He served us our drinks quickly.",
+        "translation": "phục vụ, dọn (thức ăn)"
+    },
+    {
+        "text": "vegetable",
+        "ipa": "\\[védzətəbəl\\]",
+        "pos": "n.",
+        "definition": "A vegetable is a plant used as food.",
+        "example": "Carrots are my favorite vegetable.",
+        "translation": "rau, củ"
+    },
+    {
+        "text": "war",
+        "ipa": "\\[wo.r\\]",
+        "pos": "n.",
+        "definition": "A war is a big fight between two groups of people.",
+        "example": "Many young men died in the war.",
+        "translation": "chiến tranh"
+    },
+    {
+        "text": "worth",
+        "ipa": "\\[wə:re\\]",
+        "pos": "adj.",
+        "definition": "If something is worth an amount of money, it costs that amount.",
+        "example": "Our house is worth a lot of money.",
+        "translation": "đáng giá"
+    }
+]

@@ -1,0 +1,162 @@
+[
+    {
+        "text": "across",
+        "ipa": "\\[əkró:s\\]",
+        "pos": "prep.",
+        "definition": "To go across something is to go to the other side of it.",
+        "example": "He walked across the board to the other side.",
+        "translation": "ngang qua"
+    },
+    {
+        "text": "breathe",
+        "ipa": "\\[bri:ð\\]",
+        "pos": "v.",
+        "definition": "To breathe means to let air go in and out of your body.",
+        "example": "We need strong healthy lungs to help us breathe well.",
+        "translation": "thở"
+    },
+    {
+        "text": "characteristic",
+        "ipa": "\\[kærikteristik\\]",
+        "pos": "n.",
+        "definition": "A characteristic is something that shows what a person or a thing is like",
+        "example": "One characteristic of tigers is their black stripes.",
+        "translation": "đặc điểm"
+    },
+    {
+        "text": "consume",
+        "ipa": "\\[kənsu:m\\]",
+        "pos": "v.",
+        "definition": "To consume something means to eat or drink it.",
+        "example": "Jack consumed a whole plate of spaghetti.",
+        "translation": "tiêu thụ, ăn/uống"
+    },
+    {
+        "text": "excite",
+        "ipa": "\\[iksait\\]",
+        "pos": "v.",
+        "definition": "To excite someone means to make them happy and interested.",
+        "example": "I heard about the school dance on Friday. This excited me.",
+        "translation": "kích thích, làm hào hứng"
+    },
+    {
+        "text": "extreme",
+        "ipa": "\\[ikstrí:m\\]",
+        "pos": "adj.",
+        "definition": "If something is extreme, it is in a large amount or degree.",
+        "example": "His workout was so extreme that he was sweating heavily.",
+        "translation": "cực đoan, vô cùng"
+    },
+    {
+        "text": "fear",
+        "ipa": "\\[fier\\]",
+        "pos": "n.",
+        "definition": "Fear is the feeling of being afraid.",
+        "example": "I have a great fear of skateboarding.",
+        "translation": "sự sợ hãi"
+    },
+    {
+        "text": "fortunate",
+        "ipa": "\\[fo:rtſenit\\]",
+        "pos": "adj.",
+        "definition": "If you are fortunate, you are lucky.",
+        "example": "I was fortunate to get a seat.",
+        "translation": "may mắn"
+    },
+    {
+        "text": "happen",
+        "ipa": "\\[hæpən\\]",
+        "pos": "v.",
+        "definition": "If someone happens to do something, they do it by chance.",
+        "example": "I happened to meet some new friends at school today.",
+        "translation": "xảy ra (tình cờ)"
+    },
+    {
+        "text": "length",
+        "ipa": "\\[lenke\\]",
+        "pos": "n.",
+        "definition": "The length of something is how long it is from one end to the other.",
+        "example": "The length of the floor is three meters.",
+        "translation": "chiều dài"
+    },
+    {
+        "text": "mistake",
+        "ipa": "\\[misteik\\]",
+        "pos": "n.",
+        "definition": "A mistake is something you do wrong.",
+        "example": "My boss always yells at me when I make a mistake.",
+        "translation": "lỗi lầm"
+    },
+    {
+        "text": "observe",
+        "ipa": "\\[əbzə:rv\\]",
+        "pos": "v.",
+        "definition": "To observe something is to watch it.",
+        "example": "Brian observed the sun rising over the mountains.",
+        "translation": "quan sát"
+    },
+    {
+        "text": "opportunity",
+        "ipa": "\\[apərtjü:nəti\\]",
+        "pos": "n.",
+        "definition": "An opportunity is a chance to do something.",
+        "example": "I had an opportunity to take pictures in the jungle.",
+        "translation": "cơ hội"
+    },
+    {
+        "text": "prize",
+        "ipa": "\\[praiz\\]",
+        "pos": "n.",
+        "definition": "A prize is something of value that is given to the winner.",
+        "example": "I won a prize for getting the best grade on my science test.",
+        "translation": "giải thưởng"
+    },
+    {
+        "text": "race",
+        "ipa": "\\[reis\\]",
+        "pos": "n.",
+        "definition": "A race is a contest to see who is the fastest.",
+        "example": "Paul is a fast runner, so he easily won the race.",
+        "translation": "cuộc đua"
+    },
+    {
+        "text": "realize",
+        "ipa": "\\[ri:əlaiz\\]",
+        "pos": "v.",
+        "definition": "To realize is to suddenly understand.",
+        "example": "After I left my house, I realized that I left the light on.",
+        "translation": "nhận ra"
+    },
+    {
+        "text": "respond",
+        "ipa": "\\[rispånd\\]",
+        "pos": "v.",
+        "definition": "To respond is to give an answer to what someone else said.",
+        "example": "When the teacher asked the question, we all responded.",
+        "translation": "phản hồi, trả lời"
+    },
+    {
+        "text": "risk",
+        "ipa": "\\[risk\\]",
+        "pos": "n.",
+        "definition": "A risk is a chance of something bad happening.",
+        "example": "I took a risk and climbed the snowy mountain.",
+        "translation": "rủi ro"
+    },
+    {
+        "text": "wonder",
+        "ipa": "\\[wində:r\\]",
+        "pos": "v.",
+        "definition": "To wonder is to ask yourself questions or have a need to know.",
+        "example": "The young mother wondered if she'd have a boy or a girl.",
+        "translation": "tự hỏi, thắc mắc"
+    },
+    {
+        "text": "yet",
+        "ipa": "\\[jet\\]",
+        "pos": "adv.",
+        "definition": "Yet is used to say something has not happened up to now.",
+        "example": "We can't go out yet; we're still eating.",
+        "translation": "chưa (cho đến bây giờ)"
+    }
+]

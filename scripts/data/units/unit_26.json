@@ -1,0 +1,162 @@
+[
+    {
+        "text": "advice",
+        "ipa": "\\[ədvåis\\]",
+        "pos": "n.",
+        "definition": "Advice is an opinion about what to do.",
+        "example": "I don't know how to study for my exams. Can you give me some advice?",
+        "translation": "lời khuyên"
+    },
+    {
+        "text": "along",
+        "ipa": "\\[ǝló:ŋ\\]",
+        "pos": "prep.",
+        "definition": "Along means to move from one part of a road, river, etc. to another.",
+        "example": "Walk along this tunnel for ten minutes, and you'll see a door on the left.",
+        "translation": "dọc theo"
+    },
+    {
+        "text": "attention",
+        "ipa": "\\[ətenſən\\]",
+        "pos": "n.",
+        "definition": "Attention is the notice, thought, or consideration of someone.",
+        "example": "His work got the attention of two of his co-workers.",
+        "translation": "sự chú ý"
+    },
+    {
+        "text": "attract",
+        "ipa": "\\[ǝtrækt\\]",
+        "pos": "v.",
+        "definition": "To attract means to make a person or thing come closer or be interested.",
+        "example": "The magnet attracted the metal.",
+        "translation": "thu hút"
+    },
+    {
+        "text": "climb",
+        "ipa": "\\[klaim\\]",
+        "pos": "v.",
+        "definition": "To climb means to use your hands and feet to go up on something.",
+        "example": "The girls climbed to the top of the mountain.",
+        "translation": "leo, trèo"
+    },
+    {
+        "text": "drop",
+        "ipa": "\\[drap\\]",
+        "pos": "v.",
+        "definition": "To drop is to fall or allow something to fall.",
+        "example": "A small amount of water dropped from the bottle.",
+        "translation": "đánh rơi, giảm"
+    },
+    {
+        "text": "final",
+        "ipa": "\\[fainal\\]",
+        "pos": "adj.",
+        "definition": "If something is final, it is the last part.",
+        "example": "In the final part of the film, the man and the woman got married.",
+        "translation": "cuối cùng"
+    },
+    {
+        "text": "further",
+        "ipa": "\\[fé:röer\\]",
+        "pos": "adj.",
+        "definition": "Further is used to say something is from a distance or time.",
+        "example": "The escalator is further along than I thought.",
+        "translation": "xa hơn, thêm nữa"
+    },
+    {
+        "text": "imply",
+        "ipa": "\\[implái\\]",
+        "pos": "v.",
+        "definition": "To imply something is to suggest it without saying it.",
+        "example": "The man implied that he wanted the job, but he didn't say so.",
+        "translation": "ngụ ý, ám chỉ"
+    },
+    {
+        "text": "maintain",
+        "ipa": "\\[meintein\\]",
+        "pos": "v.",
+        "definition": "To maintain means to make something stay the same.",
+        "example": "The balls maintain constant movement.",
+        "translation": "duy trì"
+    },
+    {
+        "text": "neither",
+        "ipa": "\\[ni:ðər\\]",
+        "pos": "adv.",
+        "definition": "You use neither to connect two negative statements.",
+        "example": "Neither the pass on the left nor the pass on the right will lead us home.",
+        "translation": "cũng không (cả hai)"
+    },
+    {
+        "text": "otherwise",
+        "ipa": "\\[iðərwaiz\\]",
+        "pos": "adv.",
+        "definition": "Otherwise means different or in another way.",
+        "example": "It's good to stay active; otherwise, you'll gain weight.",
+        "translation": "nếu không thì"
+    },
+    {
+        "text": "physical",
+        "ipa": "\\[fizikəl\\]",
+        "pos": "adj.",
+        "definition": "If something is physical, it is related to your body and not your mind.",
+        "example": "Biking is good for your physical health.",
+        "translation": "thể chất, vật lý"
+    },
+    {
+        "text": "prove",
+        "ipa": "\\[pru:v\\]",
+        "pos": "v.",
+        "definition": "To prove something is to show that it is true.",
+        "example": "My teacher proved the answer on the board.",
+        "translation": "chứng minh"
+    },
+    {
+        "text": "react",
+        "ipa": "\\[ri:ækt\\]",
+        "pos": "v.",
+        "definition": "To react is to act in a certain way because of something that happened.",
+        "example": "James reacted badly to the news.",
+        "translation": "phản ứng"
+    },
+    {
+        "text": "ride",
+        "ipa": "\\[raid\\]",
+        "pos": "v.",
+        "definition": "To ride something is to travel on it. You can ride an animal, a bike, etc.",
+        "example": "I will ride a roller-coaster for the first time today.",
+        "translation": "cưỡi, đi (xe)"
+    },
+    {
+        "text": "situated",
+        "ipa": "\\[sítſueitid\\]",
+        "pos": "adj.",
+        "definition": "If something is situated somewhere, it is in that place.",
+        "example": "The white board is situated between the two men.",
+        "translation": "nằm ở, tọa lạc"
+    },
+    {
+        "text": "society",
+        "ipa": "\\[səsaiəti\\]",
+        "pos": "n.",
+        "definition": "Society is people and the way that they live.",
+        "example": "Society expects people to be good and honest.",
+        "translation": "xã hội"
+    },
+    {
+        "text": "standard",
+        "ipa": "\\[stændə:rd\\]",
+        "pos": "n.",
+        "definition": "A standard is what people consider normal or good.",
+        "example": "This older model TV is below our store's standards.",
+        "translation": "tiêu chuẩn"
+    },
+    {
+        "text": "suggest",
+        "ipa": "\\[səgdzest\\]",
+        "pos": "v.",
+        "definition": "To suggest something means to give an idea or plan about it.",
+        "example": "He suggested that we go to see his boss.",
+        "translation": "đề nghị, gợi ý"
+    }
+]

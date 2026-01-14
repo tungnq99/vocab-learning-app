@@ -1,0 +1,162 @@
+[
+    {
+        "text": "above",
+        "ipa": "\\[əbiv\\]",
+        "pos": "prep.",
+        "definition": "If something is above, it is at a higher level than something else.",
+        "example": "He straightened the sign that was above the crowd.",
+        "translation": "ở trên"
+    },
+    {
+        "text": "ahead",
+        "ipa": "\\[ǝhed\\]",
+        "pos": "adv.",
+        "definition": "If something is ahead of something else, it is in front of it.",
+        "example": "The blue car drove on ahead of us.",
+        "translation": "phía trước"
+    },
+    {
+        "text": "amount",
+        "ipa": "\\[əmaunt\\]",
+        "pos": "n.",
+        "definition": "An amount is how much there is of something.",
+        "example": "Can I use my card to pay for the entire amount?",
+        "translation": "số lượng"
+    },
+    {
+        "text": "belief",
+        "ipa": "\\[bili:f\\]",
+        "pos": "n.",
+        "definition": "A belief is a strong feeling that something is correct or true.",
+        "example": "A preacher or priest should have a strong belief in God.",
+        "translation": "niềm tin"
+    },
+    {
+        "text": "center",
+        "ipa": "\\[sentər\\]",
+        "pos": "n.",
+        "definition": "The center of something is the middle of it.",
+        "example": "The center of a dart board is the most important spot.",
+        "translation": "trung tâm"
+    },
+    {
+        "text": "common",
+        "ipa": "\\[kámən\\]",
+        "pos": "adj.",
+        "definition": "If something is common, it happens often or there is much of it.",
+        "example": "It is common for snow to fall in the winter.",
+        "translation": "phổ biến, thông thường"
+    },
+    {
+        "text": "cost",
+        "ipa": "\\[ko:st\\]",
+        "pos": "v.",
+        "definition": "To cost is to require expenditure or payment.",
+        "example": "These designer shoes cost more than the regular ones.",
+        "translation": "chi phí, giá"
+    },
+    {
+        "text": "demonstrate",
+        "ipa": "\\[demenstreit\\]",
+        "pos": "v.",
+        "definition": "To demonstrate something is to show how it is done.",
+        "example": "She demonstrated her plan to her co-workers.",
+        "translation": "chứng minh, thể hiện"
+    },
+    {
+        "text": "different",
+        "ipa": "\\[difərənt\\]",
+        "pos": "adj.",
+        "definition": "Different describes someone or something that is not the same as others.",
+        "example": "Each of my sisters has a different hair style from one another.",
+        "translation": "khác biệt"
+    },
+    {
+        "text": "evidence",
+        "ipa": "\\[evidəns\\]",
+        "pos": "n.",
+        "definition": "Evidence is a fact or thing that you use to prove something.",
+        "example": "He used the pictures as evidence that UFOs are real.",
+        "translation": "bằng chứng"
+    },
+    {
+        "text": "honesty",
+        "ipa": "\\[anisti\\]",
+        "pos": "n.",
+        "definition": "Honesty means the quality of being truthful or honest.",
+        "example": "A courtroom should be a place of honesty.",
+        "translation": "sự trung thực"
+    },
+    {
+        "text": "idiom",
+        "ipa": "\\[idiəm\\]",
+        "pos": "n.",
+        "definition": "An idiom is a phrase with a meaning different from its words.",
+        "example": "The idiom \"when pigs fly\" means that something will never happen.",
+        "translation": "thành ngữ"
+    },
+    {
+        "text": "independent",
+        "ipa": "\\[indipendent\\]",
+        "pos": "adj.",
+        "definition": "If something is independent, it is not controlled by something else.",
+        "example": "She chose to live an independent life in the country.",
+        "translation": "độc lập"
+    },
+    {
+        "text": "inside",
+        "ipa": "\\[Insaid\\]",
+        "pos": "n.",
+        "definition": "Inside means the inner part, space or side of something.",
+        "example": "The inside of the box was empty.",
+        "translation": "bên trong"
+    },
+    {
+        "text": "master",
+        "ipa": "\\[mæstər\\]",
+        "pos": "n.",
+        "definition": "A master is a person who is very good at something.",
+        "example": "My brother is a master of taekwondo.",
+        "translation": "bậc thầy"
+    },
+    {
+        "text": "memory",
+        "ipa": "\\[méməri\\]",
+        "pos": "n.",
+        "definition": "A memory is something you remember.",
+        "example": "The memory of my first time in the city will always be the best.",
+        "translation": "ký ức, trí nhớ"
+    },
+    {
+        "text": "proper",
+        "ipa": "\\[prápər\\]",
+        "pos": "adj.",
+        "definition": "If something is proper, it is right.",
+        "example": "It is not proper to throw your garbage on the road.",
+        "translation": "thích hợp, đúng đắn"
+    },
+    {
+        "text": "scan",
+        "ipa": "\\[skæn\\]",
+        "pos": "v.",
+        "definition": "To scan something is to look at it very carefully.",
+        "example": "You must scan each person closely.",
+        "translation": "quét, xem xét kỹ lưỡng"
+    },
+    {
+        "text": "section",
+        "ipa": "\\[sekjən\\]",
+        "pos": "n.",
+        "definition": "A section is a part of something larger.",
+        "example": "The green section of the graph is the most important part.",
+        "translation": "phần, mục"
+    },
+    {
+        "text": "surface",
+        "ipa": "\\[se:rfis\\]",
+        "pos": "n.",
+        "definition": "The surface of something is the top part or outside of it.",
+        "example": "The surface of the moon is very rough.",
+        "translation": "bề mặt"
+    }
+]

@@ -1,0 +1,162 @@
+[
+    {
+        "text": "appear",
+        "ipa": "\\[əpiər\\]",
+        "pos": "v.",
+        "definition": "To appear is to seem.",
+        "example": "She appeared to be sad. She was crying.",
+        "translation": "dường như, có vẻ"
+    },
+    {
+        "text": "base",
+        "ipa": "\\[beis\\]",
+        "pos": "n.",
+        "definition": "The base is the bottom of something.",
+        "example": "The base of the table has three legs.",
+        "translation": "đáy, chân (của vật)"
+    },
+    {
+        "text": "brain",
+        "ipa": "\\[brein\\]",
+        "pos": "n.",
+        "definition": "The brain is the organ in your head that lets you think.",
+        "example": "You must use your brain to solve the problem.",
+        "translation": "não"
+    },
+    {
+        "text": "career",
+        "ipa": "\\[kəriər\\]",
+        "pos": "n.",
+        "definition": "A career is a job that you do for a large part of your life.",
+        "example": "He was in the hospitality business for most of his career.",
+        "translation": "sự nghiệp"
+    },
+    {
+        "text": "clerk",
+        "ipa": "\\[kle:rk\\]",
+        "pos": "n.",
+        "definition": "A clerk is a type of worker. Clerks in a store help customers.",
+        "example": "The clerk added up her bill for the groceries.",
+        "translation": "nhân viên bán hàng, thư ký"
+    },
+    {
+        "text": "effort",
+        "ipa": "\\[éfərt\\]",
+        "pos": "n.",
+        "definition": "Effort is hard work or an attempt to do something.",
+        "example": "He always puts a lot of effort into his studies.",
+        "translation": "nỗ lực, cố gắng"
+    },
+    {
+        "text": "enter",
+        "ipa": "\\[enter\\]",
+        "pos": "v.",
+        "definition": "To enter a place is to go into it.",
+        "example": "Two guards greeted me as I entered the front door.",
+        "translation": "đi vào"
+    },
+    {
+        "text": "excellent",
+        "ipa": "\\[éksələnt\\]",
+        "pos": "adj.",
+        "definition": "When something is excellent, it is very good.",
+        "example": "I got an excellent score on my school test.",
+        "translation": "xuất sắc"
+    },
+    {
+        "text": "hero",
+        "ipa": "\\[hí:rou\\]",
+        "pos": "n.",
+        "definition": "A hero is a brave person who does things to help others.",
+        "example": "To children, the man in the blue and red costume was a real hero.",
+        "translation": "anh hùng"
+    },
+    {
+        "text": "hurry",
+        "ipa": "\\[heri\\]",
+        "pos": "v.",
+        "definition": "To hurry is to do something quickly.",
+        "example": "I hurried home on my bike.",
+        "translation": "vội vàng, nhanh chóng"
+    },
+    {
+        "text": "inform",
+        "ipa": "\\[inform\\]",
+        "pos": "v.",
+        "definition": "To inform someone is to tell them about something.",
+        "example": "I called and informed her about my idea.",
+        "translation": "thông báo"
+    },
+    {
+        "text": "later",
+        "ipa": "\\[leitə:r\\]",
+        "pos": "adv.",
+        "definition": "Later means after the present, expected, or usual time.",
+        "example": "She missed the train, so she'll arrive a little later than expected.",
+        "translation": "muộn hơn, sau đó"
+    },
+    {
+        "text": "leave",
+        "ipa": "\\[li:v\\]",
+        "pos": "v.",
+        "definition": "To leave means to go away from someone or something.",
+        "example": "He packed his bag and was ready to leave for home.",
+        "translation": "rời khỏi, bỏ đi"
+    },
+    {
+        "text": "locate",
+        "ipa": "\\[loukeit\\]",
+        "pos": "v.",
+        "definition": "To locate something is to find it.",
+        "example": "I could not locate my keys in the house.",
+        "translation": "xác định vị trí, tìm thấy"
+    },
+    {
+        "text": "nurse",
+        "ipa": "\\[nə:rs\\]",
+        "pos": "n.",
+        "definition": "A nurse is a person who helps sick people in the hospital.",
+        "example": "A nurse helped me get better.",
+        "translation": "y tá"
+    },
+    {
+        "text": "operation",
+        "ipa": "\\[apəreifən\\]",
+        "pos": "n.",
+        "definition": "An operation is when a doctor replaces or removes something in the body.",
+        "example": "The operation on my arm was a success.",
+        "translation": "ca phẫu thuật"
+    },
+    {
+        "text": "pain",
+        "ipa": "\\[pein\\]",
+        "pos": "n.",
+        "definition": "Pain is the feeling that you have when you are hurt.",
+        "example": "His head was full of pain.",
+        "translation": "cơn đau"
+    },
+    {
+        "text": "refuse",
+        "ipa": "\\[rifjú:z\\]",
+        "pos": "v.",
+        "definition": "To refuse something is to say \"no\" to it.",
+        "example": "The dog refused to play with the cat.",
+        "translation": "từ chối"
+    },
+    {
+        "text": "though",
+        "ipa": "\\[õou\\]",
+        "pos": "conj.",
+        "definition": "Though is used when the second idea makes the first seem surprising.",
+        "example": "Though he was overweight, he liked to be active.",
+        "translation": "mặc dù"
+    },
+    {
+        "text": "various",
+        "ipa": "\\[veəriəs\\]",
+        "pos": "adj.",
+        "definition": "If something is various, there are many types of it.",
+        "example": "She owned shoes of various styles.",
+        "translation": "đa dạng"
+    }
+]

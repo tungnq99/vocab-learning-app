@@ -1,0 +1,162 @@
+[
+    {
+        "text": "anymore",
+        "ipa": "\\[enimo:r\\]",
+        "pos": "adv.",
+        "definition": "Anymore means any longer.",
+        "example": "Her old pants don't fit her anymore.",
+        "translation": "không còn nữa"
+    },
+    {
+        "text": "asleep",
+        "ipa": "\\[əsli:p\\]",
+        "pos": "adj.",
+        "definition": "When a person is asleep, they are not awake.",
+        "example": "The baby has been asleep for hours.",
+        "translation": "đang ngủ"
+    },
+    {
+        "text": "berry",
+        "ipa": "\\[beri\\]",
+        "pos": "n.",
+        "definition": "A berry is a small round fruit that grows on certain plants and trees.",
+        "example": "The berry looked delicious.",
+        "translation": "quả mọng"
+    },
+    {
+        "text": "collect",
+        "ipa": "\\[kəlékt\\]",
+        "pos": "v.",
+        "definition": "To collect things is to group them together all in one place.",
+        "example": "I collected shells when I was younger.",
+        "translation": "thu thập, sưu tầm"
+    },
+    {
+        "text": "compete",
+        "ipa": "\\[kəmpi:t\\]",
+        "pos": "v.",
+        "definition": "To compete is to try to be better than someone.",
+        "example": "He will compete with very good athletes.",
+        "translation": "cạnh tranh, thi đấu"
+    },
+    {
+        "text": "conversation",
+        "ipa": "\\[kanvərseijən\\]",
+        "pos": "n.",
+        "definition": "A conversation is a talk between people.",
+        "example": "There were two conversations going on at once.",
+        "translation": "cuộc trò chuyện"
+    },
+    {
+        "text": "creature",
+        "ipa": "\\[krí:tfər\\]",
+        "pos": "n.",
+        "definition": "A creature is any living thing.",
+        "example": "The creature we saw today was either a dolphin or a porpoise.",
+        "translation": "sinh vật"
+    },
+    {
+        "text": "decision",
+        "ipa": "\\[disizən\\]",
+        "pos": "n.",
+        "definition": "A decision is a choice.",
+        "example": "He made the wrong decision.",
+        "translation": "quyết định"
+    },
+    {
+        "text": "either",
+        "ipa": "\\[i:ðər\\]",
+        "pos": "conj.",
+        "definition": "Either is used with \"or\" to say there are two or more possibilities.",
+        "example": "You can choose to be either white or black when you play chess.",
+        "translation": "một trong hai"
+    },
+    {
+        "text": "forest",
+        "ipa": "\\[fo(:)rist\\]",
+        "pos": "n.",
+        "definition": "A forest is a place with lots of trees and animals.",
+        "example": "I love to go walking in the forest.",
+        "translation": "rừng"
+    },
+    {
+        "text": "ground",
+        "ipa": "\\[graund\\]",
+        "pos": "n.",
+        "definition": "The ground is the top part of the Earth that we walk on.",
+        "example": "The ground under our feet was dry and brown.",
+        "translation": "mặt đất"
+    },
+    {
+        "text": "introduce",
+        "ipa": "\\[introdju:s\\]",
+        "pos": "v.",
+        "definition": "To introduce someone or something is to say who they are.",
+        "example": "I introduced myself to our newest co-worker today.",
+        "translation": "giới thiệu"
+    },
+    {
+        "text": "marry",
+        "ipa": "\\[mæri\\]",
+        "pos": "v.",
+        "definition": "To marry is to legally become husband and wife.",
+        "example": "Rose and Henry were married, and they lived happily.",
+        "translation": "kết hôn"
+    },
+    {
+        "text": "prepare",
+        "ipa": "\\[pripɛər\\]",
+        "pos": "v.",
+        "definition": "To prepare is to get ready for something.",
+        "example": "I prepared my speech to the class.",
+        "translation": "chuẩn bị"
+    },
+    {
+        "text": "sail",
+        "ipa": "\\[seil\\]",
+        "pos": "v.",
+        "definition": "To sail is to move a boat on the water.",
+        "example": "I love to sail my boat on the lake.",
+        "translation": "chèo thuyền, đi thuyền"
+    },
+    {
+        "text": "serious",
+        "ipa": "\\[siəriəs\\]",
+        "pos": "adj.",
+        "definition": "When something is serious, it is bad or unsafe.",
+        "example": "The accident was very serious.",
+        "translation": "nghiêm trọng"
+    },
+    {
+        "text": "spend",
+        "ipa": "\\[spend\\]",
+        "pos": "v.",
+        "definition": "To spend is to use time doing something or being somewhere.",
+        "example": "I like to spend my free time fishing.",
+        "translation": "dành (thời gian)"
+    },
+    {
+        "text": "strange",
+        "ipa": "\\[streindz\\]",
+        "pos": "adj.",
+        "definition": "When something is strange, it is not normal.",
+        "example": "Joe had a strange look on his face after he saw what happened.",
+        "translation": "kỳ lạ, xa lạ"
+    },
+    {
+        "text": "truth",
+        "ipa": "\\[tru:e\\]",
+        "pos": "n.",
+        "definition": "The truth is a fact or something that is right.",
+        "example": "He was telling the truth about seeing a large green snake.",
+        "translation": "sự thật"
+    },
+    {
+        "text": "wake",
+        "ipa": "\\[weik\\]",
+        "pos": "v.",
+        "definition": "To wake is to not be sleeping anymore.",
+        "example": "He is always full of energy when he wakes in the morning.",
+        "translation": "thức dậy"
+    }
+]

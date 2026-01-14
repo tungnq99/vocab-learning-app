@@ -1,0 +1,162 @@
+[
+    {
+        "text": "alive",
+        "ipa": "\\[əlaiv\\]",
+        "pos": "adj.n",
+        "definition": "If someone or something is alive, they are not dead.",
+        "example": "My grandparents are still alive even though they are over 90.",
+        "translation": "còn sống"
+    },
+    {
+        "text": "bone",
+        "ipa": "\\[boun\\]",
+        "pos": "n.",
+        "definition": "A bone is a hard part of the body.",
+        "example": "I brought home a nice bone for my dog.",
+        "translation": "xương"
+    },
+    {
+        "text": "bother",
+        "ipa": "\\[báðər\\]",
+        "pos": "v.",
+        "definition": "To bother is to make the effort to do something.",
+        "example": "No one bothered to wash the dishes today.",
+        "translation": "bận tâm, làm phiền"
+    },
+    {
+        "text": "captain",
+        "ipa": "\\[kæptin\\]",
+        "pos": "n.",
+        "definition": "A captain is the person who leads a ship or airplane.",
+        "example": "The captain sailed his ship to Australia.",
+        "translation": "thuyền trưởng, cơ trưởng"
+    },
+    {
+        "text": "conclusion",
+        "ipa": "\\[kənklu:zən\\]",
+        "pos": "n.",
+        "definition": "The conclusion of something is the final part of it.",
+        "example": "At the conclusion of the race, the spectators cheered for the winner.",
+        "translation": "kết luận, phần cuối"
+    },
+    {
+        "text": "doubt",
+        "ipa": "\\[daut\\]",
+        "pos": "n.",
+        "definition": "Doubt is a feeling of not being sure.",
+        "example": "I have doubt that the story is true.",
+        "translation": "sự nghi ngờ"
+    },
+    {
+        "text": "explore",
+        "ipa": "\\[ikspló:r\\]",
+        "pos": "v.",
+        "definition": "To explore is to look for new places.",
+        "example": "He wants to explore the world and see new things.",
+        "translation": "khám phá"
+    },
+    {
+        "text": "foreign",
+        "ipa": "\\[fo(:)rin\\]",
+        "pos": "adj.",
+        "definition": "If something is foreign, it is from a different country.",
+        "example": "Mexican food is a popular foreign food.",
+        "translation": "nước ngoài"
+    },
+    {
+        "text": "glad",
+        "ipa": "\\[glæd\\]",
+        "pos": "adj.",
+        "definition": "If you are glad, you are happy.",
+        "example": "I am glad you came to my party.",
+        "translation": "vui mừng, hân hạnh"
+    },
+    {
+        "text": "however",
+        "ipa": "\\[hauevər\\]",
+        "pos": "adv.",
+        "definition": "However means despite or not being influenced by something.",
+        "example": "She is a great cook. However, she never had professional lessons.",
+        "translation": "tuy nhiên"
+    },
+    {
+        "text": "injustice",
+        "ipa": "\\[indzistis\\]",
+        "pos": "n.",
+        "definition": "Injustice is a lack of fairness or justice.",
+        "example": "Putting an innocent person in jail is an act of injustice.",
+        "translation": "sự bất công"
+    },
+    {
+        "text": "international",
+        "ipa": "\\[internæſənəl\\]",
+        "pos": "adj.",
+        "definition": "If something is international, it involves more than one country.",
+        "example": "The United Nations is a powerful international organization.",
+        "translation": "quốc tế"
+    },
+    {
+        "text": "lawyer",
+        "ipa": "\\[lo:je:r\\]",
+        "pos": "n.",
+        "definition": "A lawyer works with the law and represents people in court.",
+        "example": "The lawyer left the courthouse after the judge made her decision.",
+        "translation": "luật sư"
+    },
+    {
+        "text": "mention",
+        "ipa": "\\[menſən\\]",
+        "pos": "v.",
+        "definition": "To mention something is to talk about it.",
+        "example": "The doctors mentioned the problems that the patient was having.",
+        "translation": "đề cập"
+    },
+    {
+        "text": "policy",
+        "ipa": "\\[påləsi\\]",
+        "pos": "n.",
+        "definition": "A policy is a rule.",
+        "example": "He told us that his policy was to put customers first.",
+        "translation": "chính sách, quy định"
+    },
+    {
+        "text": "social",
+        "ipa": "\\[soufəl\\]",
+        "pos": "adj.",
+        "definition": "If something is social, it is about many people in a community.",
+        "example": "People should come together and fix the world's social problems.",
+        "translation": "xã hội"
+    },
+    {
+        "text": "speech",
+        "ipa": "\\[spi:t\\]",
+        "pos": "n.",
+        "definition": "A speech is something said to a group of people.",
+        "example": "She gave a speech to the class.",
+        "translation": "bài phát biểu"
+    },
+    {
+        "text": "staff",
+        "ipa": "\\[stæf\\]",
+        "pos": "n.",
+        "definition": "A staff is a group of people working together in a company.",
+        "example": "My dad has a staff of four people to help him at the office.",
+        "translation": "đội ngũ nhân viên"
+    },
+    {
+        "text": "toward",
+        "ipa": "\\[təwɔ:rd\\]",
+        "pos": "prep.",
+        "definition": "If you go toward something, you go closer to it.",
+        "example": "Santa walked toward my house with a special tree.",
+        "translation": "về phía"
+    },
+    {
+        "text": "wood",
+        "ipa": "\\[wud\\]",
+        "pos": "n.",
+        "definition": "Wood is the thing that trees are made of.",
+        "example": "I put the pieces of wood in a pile.",
+        "translation": "gỗ"
+    }
+]

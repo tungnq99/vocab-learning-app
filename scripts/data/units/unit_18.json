@@ -1,0 +1,162 @@
+[
+    {
+        "text": "argue",
+        "ipa": "\\[á:rgju:\\]",
+        "pos": "v.",
+        "definition": "To argue is to angrily speak to someone because you do not agree.",
+        "example": "We argued about where to go for dinner.",
+        "translation": "tranh cãi"
+    },
+    {
+        "text": "communicate",
+        "ipa": "\\[kəmjü:nəkèit\\]",
+        "pos": "v.",
+        "definition": "To communicate is to give information by talking, writing, etc.",
+        "example": "I communicated with Paul about his new ideas.",
+        "translation": "giao tiếp"
+    },
+    {
+        "text": "crowd",
+        "ipa": "\\[kraud\\]",
+        "pos": "n.",
+        "definition": "A crowd is a large group of people.",
+        "example": "A large crowd had gathered on the street to see the accident.",
+        "translation": "đám đông"
+    },
+    {
+        "text": "depend",
+        "ipa": "\\[dipend\\]",
+        "pos": "v.",
+        "definition": "To depend on someone or something is to need them.",
+        "example": "Children depend on their parents for many things.",
+        "translation": "phụ thuộc"
+    },
+    {
+        "text": "dish",
+        "ipa": "\\[dij\\]",
+        "pos": "n.",
+        "definition": "A dish is a plate.",
+        "example": "She put a clean white dish on the table.",
+        "translation": "cái đĩa, món ăn"
+    },
+    {
+        "text": "empty",
+        "ipa": "\\[empti\\]",
+        "pos": "adj.",
+        "definition": "If something is empty, it does not have anything in it.",
+        "example": "My gas tank was almost empty, so I couldn't drive my car very long.",
+        "translation": "trống rỗng"
+    },
+    {
+        "text": "exact",
+        "ipa": "\\[igzækt\\]",
+        "pos": "adj.",
+        "definition": "If something is exact, it is just the right amount.",
+        "example": "Please use the exact amount of sugar for the cake.",
+        "translation": "chính xác"
+    },
+    {
+        "text": "fresh",
+        "ipa": "\\[fres\\]",
+        "pos": "adj.",
+        "definition": "If something is fresh, it is new.",
+        "example": "I just bought these oranges. They are very fresh.",
+        "translation": "tươi, mới"
+    },
+    {
+        "text": "gather",
+        "ipa": "\\[gæðər\\]",
+        "pos": "v.",
+        "definition": "To gather is to collect several things usually from different places.",
+        "example": "Sam gathered some flowers for his mother.",
+        "translation": "thu thập, tụ tập"
+    },
+    {
+        "text": "indicate",
+        "ipa": "\\[indikeit\\]",
+        "pos": "v.",
+        "definition": "To indicate means to show, point or make something clear.",
+        "example": "He pointed to his eyes to indicate where he had hurt himself.",
+        "translation": "chỉ ra, biểu thị"
+    },
+    {
+        "text": "item",
+        "ipa": "\\[aitem\\]",
+        "pos": "n.",
+        "definition": "An item is a thing that you buy or sell.",
+        "example": "I have many items for school in my bag.",
+        "translation": "món hàng, vật phẩm"
+    },
+    {
+        "text": "offer",
+        "ipa": "\\[5(:)fer\\]",
+        "pos": "v.",
+        "definition": "To offer is to present someone with something.",
+        "example": "He offered me the keys to his car.",
+        "translation": "đề nghị, tặng"
+    },
+    {
+        "text": "price",
+        "ipa": "\\[prais\\]",
+        "pos": "n.",
+        "definition": "The price of something is how much it costs.",
+        "example": "What is the price of this item?",
+        "translation": "giá"
+    },
+    {
+        "text": "product",
+        "ipa": "\\[prådəkt\\]",
+        "pos": "n.",
+        "definition": "A product is something that is made.",
+        "example": "My sister has many beauty products in her room.",
+        "translation": "sản phẩm"
+    },
+    {
+        "text": "property",
+        "ipa": "\\[pråparti\\]",
+        "pos": "n.",
+        "definition": "Property is something that someone owns.",
+        "example": "The house is now my property.",
+        "translation": "tài sản, của cải"
+    },
+    {
+        "text": "purchase",
+        "ipa": "\\[pə:rtſəs\\]",
+        "pos": "v.",
+        "definition": "To purchase something is to buy it.",
+        "example": "I recently purchased a new car.",
+        "translation": "mua"
+    },
+    {
+        "text": "recommend",
+        "ipa": "\\[rėkǝmend\\]",
+        "pos": "v.",
+        "definition": "To recommend something is to say that someone should do it.",
+        "example": "My doctor recommended that I get some exercise.",
+        "translation": "giới thiệu, đề xuất"
+    },
+    {
+        "text": "select",
+        "ipa": "\\[silekt\\]",
+        "pos": "v.",
+        "definition": "To select something is to choose it.",
+        "example": "I hope that I selected the right answers on the test.",
+        "translation": "chọn"
+    },
+    {
+        "text": "tool",
+        "ipa": "\\[tu:l\\]",
+        "pos": "n.",
+        "definition": "A tool is something that helps you do a task.",
+        "example": "We used a tool to fix the window.",
+        "translation": "công cụ, dụng cụ"
+    },
+    {
+        "text": "treat",
+        "ipa": "\\[trict\\]",
+        "pos": "v.",
+        "definition": "To treat is to act in a certain way toward someone.",
+        "example": "The cats treated the mouse very nicely.",
+        "translation": "đối xử, cư xử"
+    }
+]

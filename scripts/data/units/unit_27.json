@@ -1,0 +1,162 @@
+[
+    {
+        "text": "actually",
+        "ipa": "\\[æktjuəli\\]",
+        "pos": "adv.",
+        "definition": "Actually means in fact or really.",
+        "example": "My dad looks a little mean, but actually he's very kind.",
+        "translation": "thực sự, trên thực tế"
+    },
+    {
+        "text": "bite",
+        "ipa": "\\[bait\\]",
+        "pos": "n.",
+        "definition": "Bite is the act of using your teeth to cut and tear into something.",
+        "example": "The boy took a big bite out of his hamburger.",
+        "translation": "cắn"
+    },
+    {
+        "text": "coast",
+        "ipa": "\\[koust\\]",
+        "pos": "n.",
+        "definition": "The coast is the land by an ocean.",
+        "example": "I stayed on the southern coast of Australia.",
+        "translation": "bờ biển"
+    },
+    {
+        "text": "deal",
+        "ipa": "\\[di:l\\]",
+        "pos": "n.",
+        "definition": "A deal is an agreement that you have with another person.",
+        "example": "I made a deal with the other company to give us some money.",
+        "translation": "thỏa thuận"
+    },
+    {
+        "text": "desert",
+        "ipa": "\\[dézərt\\]",
+        "pos": "n.",
+        "definition": "The desert is an area of land without many plants or water.",
+        "example": "Not many plants grow in the desert.",
+        "translation": "sa mạc"
+    },
+    {
+        "text": "earthquake",
+        "ipa": "\\[ətrəkweik\\]",
+        "pos": "n.",
+        "definition": "An earthquake is a shaking movement of the ground.",
+        "example": "The building shook during the earthquake.",
+        "translation": "động đất"
+    },
+    {
+        "text": "effective",
+        "ipa": "\\[ifėktiv\\]",
+        "pos": "adj.",
+        "definition": "If something is effective, it works well.",
+        "example": "Swimming is an effective way to stay healthy.",
+        "translation": "hiệu quả"
+    },
+    {
+        "text": "examine",
+        "ipa": "\\[igzæmin\\]",
+        "pos": "v.",
+        "definition": "To examine something is to look at it carefully.",
+        "example": "The doctor examined my eyes today.",
+        "translation": "kiểm tra, xem xét"
+    },
+    {
+        "text": "false",
+        "ipa": "\\[fo:ls\\]",
+        "pos": "adj.",
+        "definition": "If something is false, it is not correct.",
+        "example": "If you think the answer is false, press the red button.",
+        "translation": "sai, giả"
+    },
+    {
+        "text": "gift",
+        "ipa": "\\[gift\\]",
+        "pos": "n.",
+        "definition": "A gift is something you give someone.",
+        "example": "Dave received many gifts for Christmas.",
+        "translation": "quà tặng"
+    },
+    {
+        "text": "hunger",
+        "ipa": "\\[hingər\\]",
+        "pos": "n.",
+        "definition": "Hunger is the feeling that you get when you need to eat.",
+        "example": "After playing all day long, he was filled with hunger.",
+        "translation": "cơn đói"
+    },
+    {
+        "text": "imagine",
+        "ipa": "\\[imædzin\\]",
+        "pos": "v.",
+        "definition": "To imagine something is to think of it in your mind.",
+        "example": "Sally imagined herself winning lots of money.",
+        "translation": "tưởng tượng"
+    },
+    {
+        "text": "journey",
+        "ipa": "\\[dzenil\\]",
+        "pos": "n.",
+        "definition": "A journey is a long trip.",
+        "example": "I went on a journey across the country with my parents.",
+        "translation": "cuộc hành trình"
+    },
+    {
+        "text": "puzzle",
+        "ipa": "\\[pózl\\]",
+        "pos": "n.",
+        "definition": "A puzzle is something that is hard to understand.",
+        "example": "The question was a puzzle to him.",
+        "translation": "câu đố, điều bí ẩn"
+    },
+    {
+        "text": "quite",
+        "ipa": "\\[kwait\\]",
+        "pos": "adv.",
+        "definition": "Quite is used to say that something is complete or very much.",
+        "example": "I think typing on a keyboard is quite easy.",
+        "translation": "khá là, hoàn toàn"
+    },
+    {
+        "text": "rather",
+        "ipa": "\\[ræðə:r\\]",
+        "pos": "adv.",
+        "definition": "Rather is used when you want to do one thing but not the other.",
+        "example": "I would rather have the red one than the blue one.",
+        "translation": "thà... hơn"
+    },
+    {
+        "text": "specific",
+        "ipa": "\\[spisifik\\]",
+        "pos": "adj.",
+        "definition": "If something is specific, it is precise or exact.",
+        "example": "Please choose a specific place on the map.",
+        "translation": "cụ thể, đặc trưng"
+    },
+    {
+        "text": "tour",
+        "ipa": "\\[tuǝ:r\\]",
+        "pos": "n.",
+        "definition": "A tour is a short trip in which you see many sights.",
+        "example": "I took a tour of Asia and Europe.",
+        "translation": "chuyến tham quan"
+    },
+    {
+        "text": "trip",
+        "ipa": "\\[trip\\]",
+        "pos": "n.",
+        "definition": "A trip is a journey to a certain place.",
+        "example": "Ken took a trip to the city yesterday.",
+        "translation": "chuyến đi"
+    },
+    {
+        "text": "value",
+        "ipa": "\\[vælju:\\]",
+        "pos": "n.",
+        "definition": "If something has value, it is worth a lot of money.",
+        "example": "Matthew found a treasure of very high value.",
+        "translation": "giá trị"
+    }
+]
