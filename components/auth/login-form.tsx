@@ -9,6 +9,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
 import { toast } from 'sonner';
+import { getAuthErrorMessage } from '@/lib/utils/error-messages';
 
 const loginSchema = z.object({
     email: z.string().email('Invalid email address'),
@@ -44,15 +45,14 @@ export function LoginForm() {
             });
 
             if (error) {
-                toast.error(error.message);
+                toast.error(getAuthErrorMessage(error.message));
                 return;
             }
 
-            toast.success('Logged in successfully!');
-            router.push('/dashboard');
-            router.refresh();
+            toast.success('Đăng nhập thành công!');
+            router.replace('/dashboard');
         } catch (error) {
-            toast.error('Something went wrong. Please try again.');
+            toast.error('Có lỗi xảy ra. Vui lòng thử lại.');
         } finally {
             setIsLoading(false);
         }

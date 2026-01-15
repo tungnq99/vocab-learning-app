@@ -14,17 +14,9 @@ NProgress.configure({
 export function NProgressProvider({ children }: { children: React.ReactNode }) {
     const pathname = usePathname();
 
-
     useEffect(() => {
-        // Start progress bar
-        NProgress.start();
-
         // Complete progress bar after navigation
         NProgress.done();
-
-        return () => {
-            NProgress.done();
-        };
     }, [pathname]);
 
     return <>{children}</>;

@@ -1,11 +1,11 @@
 'use client';
 
-import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { LayoutDashboard, BookOpen, FolderOpen, Settings } from 'lucide-react';
 import { LogoutButton } from '@/components/auth/logout-button';
 import { cn } from '@/lib/utils';
 import { GlobalReviewNotification } from './global-review-notification';
+import { ProgressLink } from '@/components/ui/progress-link';
 
 export function Sidebar() {
     const pathname = usePathname();
@@ -20,16 +20,16 @@ export function Sidebar() {
     return (
         <aside className="w-64 bg-white dark:bg-gray-900 border-r border-gray-200 dark:border-gray-800 hidden md:flex flex-col h-screen sticky top-0">
             <div className="p-6">
-                <Link href="/dashboard" className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-violet-600">
+                <ProgressLink href="/dashboard" className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-violet-600">
                     VocabMaster
-                </Link>
+                </ProgressLink>
             </div>
 
             <nav className="flex-1 px-4 space-y-2">
                 {navItems.map((item) => {
                     const isActive = pathname === item.href;
                     return (
-                        <Link
+                        <ProgressLink
                             key={item.href}
                             href={item.href}
                             prefetch={true}
@@ -47,7 +47,7 @@ export function Sidebar() {
                                     <GlobalReviewNotification />
                                 </div>
                             )}
-                        </Link>
+                        </ProgressLink>
                     );
                 })}
             </nav>

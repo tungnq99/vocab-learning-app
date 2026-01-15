@@ -9,25 +9,68 @@ export default async function DashboardPage() {
     const supabase = await createClient();
     const { data: { user } } = await supabase.auth.getUser();
 
-    // Fetch user profile from public table
-    const { data: profile } = await supabase
-        .from('users')
-        .select('full_name, daily_goal, total_xp, current_level, current_streak, active_list_id')
-        .eq('user_id', user?.id)
-        .single();
+    const today = new Date().toISOString().split('T')[0];
+    const ninetyDaysAgo = new Date();
+    ninetyDaysAgo.setDate(ninetyDaysAgo.getDate() - 90);
 
-    // Fetch vocabulary statistics
-    const { data: vocabStats } = await supabase
-        .from('user_words')
-        .select('status')
-        .eq('user_id', user?.id);
+    // Parallel queries for independent data
+    const [
+        profileResult,
+        vocabStatsResult,
+        dailyStatsResult,
+        reviewDueResult,
+        activityDataResult
+    ] = await Promise.all([
+        // Query 1: User profile
+        supabase
+            .from('users')
+            .select('full_name, daily_goal, total_xp, current_level, current_streak, active_list_id')
+            .eq('user_id', user?.id)
+            .single(),
 
+        // Query 2: Vocabulary statistics
+        supabase
+            .from('user_words')
+            .select('status')
+            .eq('user_id', user?.id),
+
+        // Query 3: Today's XP
+        supabase
+            .from('daily_stats')
+            .select('xp_earned')
+            .eq('user_id', user?.id)
+            .eq('stat_date', today)
+            .single(),
+
+        // Query 4: Review due count
+        supabase
+            .from('user_words')
+            .select('*', { count: 'exact', head: true })
+            .eq('user_id', user?.id)
+            .lte('next_review_at', new Date().toISOString()),
+
+        // Query 5: Activity heatmap data
+        supabase
+            .from('daily_stats')
+            .select('stat_date, xp_earned')
+            .eq('user_id', user?.id)
+            .gte('stat_date', ninetyDaysAgo.toISOString().split('T')[0])
+            .order('stat_date', { ascending: true })
+    ]);
+
+    const profile = profileResult.data;
+    const vocabStats = vocabStatsResult.data;
+    const dailyStats = dailyStatsResult.data;
+    const reviewDueCount = reviewDueResult.count;
+    const activityData = activityDataResult.data;
+
+    // Compute vocab stats
     const totalWords = vocabStats?.length || 0;
     const masteredWords = vocabStats?.filter(w => w.status === 'mastered').length || 0;
     const learningWords = vocabStats?.filter(w => w.status === 'learning' || w.status === 'review').length || 0;
     const newWords = vocabStats?.filter(w => w.status === 'new').length || 0;
 
-    // Fetch active learning list
+    // Fetch active learning list (dependent on profile)
     let activeList = null;
     if (profile?.active_list_id) {
         const { data } = await supabase.rpc('get_user_lists', {
@@ -36,43 +79,10 @@ export default async function DashboardPage() {
         activeList = data?.find((list: any) => list.list_id === profile.active_list_id);
     }
 
-    // Fetch recent activity (last 5 words studied)
-    const { data: recentWords } = await supabase
-        .from('user_words')
-        .select('word_id, status, last_reviewed_at, words(text)')
-        .eq('user_id', user?.id)
-        .order('last_reviewed_at', { ascending: false, nullsFirst: false })
-        .limit(5);
-
-    // Fetch today's XP from daily_stats
-    const today = new Date().toISOString().split('T')[0]; // YYYY-MM-DD
-    const { data: dailyStats } = await supabase
-        .from('daily_stats')
-        .select('xp_earned')
-        .eq('user_id', user?.id)
-        .eq('stat_date', today)
-        .single();
-
+    // Compute daily progress
     const dailyXP = dailyStats?.xp_earned || 0;
     const dailyGoal = profile?.daily_goal || 50;
-    const dailyProgress = Math.min((dailyXP / dailyGoal) * 100, 100); // Cap at 100%
-
-    // Count words due for review
-    const { count: reviewDueCount } = await supabase
-        .from('user_words')
-        .select('*', { count: 'exact', head: true })
-        .eq('user_id', user?.id)
-        .lte('next_review_at', new Date().toISOString());
-
-    // Fetch activity data for heatmap (last 90 days)
-    const ninetyDaysAgo = new Date();
-    ninetyDaysAgo.setDate(ninetyDaysAgo.getDate() - 90);
-    const { data: activityData } = await supabase
-        .from('daily_stats')
-        .select('stat_date, xp_earned')
-        .eq('user_id', user?.id)
-        .gte('stat_date', ninetyDaysAgo.toISOString().split('T')[0])
-        .order('stat_date', { ascending: true });
+    const dailyProgress = Math.min((dailyXP / dailyGoal) * 100, 100);
 
     // Calculate XP for level progression
     const currentLevel = profile?.current_level || 1;
