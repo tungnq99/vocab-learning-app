@@ -1,7 +1,7 @@
 'use client';
 
 import { usePathname } from 'next/navigation';
-import { LayoutDashboard, BookOpen, FolderOpen, Settings } from 'lucide-react';
+import { LayoutDashboard, BookOpen, FolderOpen, Settings, PenTool } from 'lucide-react';
 import { LogoutButton } from '@/components/auth/logout-button';
 import { cn } from '@/lib/utils';
 import { GlobalReviewNotification } from './global-review-notification';
@@ -13,6 +13,7 @@ export function Sidebar() {
     const navItems = [
         { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
         { href: '/learn', label: 'Learn Words', icon: BookOpen },
+        { href: '/writing', label: 'Writing Practice', icon: PenTool },
         { href: '/lists', label: 'My Lists', icon: FolderOpen },
         { href: '/settings', label: 'Settings', icon: Settings },
     ];

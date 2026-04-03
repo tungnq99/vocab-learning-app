@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, LayoutDashboard, BookOpen, FolderOpen, Trophy, Settings, LogOut } from 'lucide-react';
+import { Menu, X, LayoutDashboard, BookOpen, FolderOpen, Trophy, Settings, LogOut, PenTool } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { useRouter } from 'next/navigation';
 import { toast } from 'sonner';
@@ -19,6 +19,7 @@ export function MobileHeader() {
     const navItems = [
         { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
         { href: '/learn', label: 'Learn Words', icon: BookOpen },
+        { href: '/writing', label: 'Writing Practice', icon: PenTool },
         { href: '/lists', label: 'My Lists', icon: FolderOpen },
         { href: '/achievements', label: 'Achievements', icon: Trophy },
         { href: '/settings', label: 'Settings', icon: Settings },
