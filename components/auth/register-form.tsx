@@ -58,15 +58,15 @@ export function RegisterForm() {
 
             if (error) {
                 toast.error(error.message);
+                setIsLoading(false);
                 return;
             }
 
             toast.success('Registration successful! Please check your email to confirm.');
-            // Optionally redirect to a specific "check email" page or login
+            // Keep loading state true while redirecting
             router.push('/login');
         } catch (error) {
             toast.error('Something went wrong. Please try again.');
-        } finally {
             setIsLoading(false);
         }
     };

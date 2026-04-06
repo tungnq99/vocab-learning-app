@@ -6,9 +6,11 @@ import { createClient } from '@/lib/supabase/client';
 import { ExerciseList } from './exercise-list';
 import { WritingEditor } from './writing-editor';
 import { WritingHistory } from './writing-history';
+import { RewritingContainer } from './rewriting-container';
+import { RewritingHistory } from './rewriting-history';
 import { Loader2, PenTool, History, BookOpen } from 'lucide-react';
 
-type Tab = 'exercises' | 'editor' | 'history';
+type Tab = 'exercises' | 'editor' | 'history' | 'rewriting' | 'rewriting-history';
 
 interface WritingContainerProps {
     userId: string;
@@ -65,10 +67,10 @@ export function WritingContainer({ userId, languageId }: WritingContainerProps) 
             </div>
 
             {/* Tabs */}
-            <div className="flex gap-2 mb-6 border-b border-gray-200 dark:border-gray-800">
+            <div className="flex gap-2 mb-6 border-b border-gray-200 dark:border-gray-800 overflow-x-auto">
                 <button
                     onClick={() => setActiveTab('exercises')}
-                    className={`px-4 py-2 font-medium transition-colors flex items-center gap-2 ${
+                    className={`px-4 py-2 font-medium transition-colors flex items-center gap-2 whitespace-nowrap ${
                         activeTab === 'exercises'
                             ? 'text-indigo-600 border-b-2 border-indigo-600'
                             : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
@@ -79,7 +81,7 @@ export function WritingContainer({ userId, languageId }: WritingContainerProps) 
                 </button>
                 <button
                     onClick={() => setActiveTab('history')}
-                    className={`px-4 py-2 font-medium transition-colors flex items-center gap-2 ${
+                    className={`px-4 py-2 font-medium transition-colors flex items-center gap-2 whitespace-nowrap ${
                         activeTab === 'history'
                             ? 'text-indigo-600 border-b-2 border-indigo-600'
                             : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
@@ -87,6 +89,28 @@ export function WritingContainer({ userId, languageId }: WritingContainerProps) 
                 >
                     <History className="w-4 h-4" />
                     History
+                </button>
+                <button
+                    onClick={() => setActiveTab('rewriting')}
+                    className={`px-4 py-2 font-medium transition-colors flex items-center gap-2 whitespace-nowrap ${
+                        activeTab === 'rewriting'
+                            ? 'text-indigo-600 border-b-2 border-indigo-600'
+                            : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
+                    }`}
+                >
+                    <BookOpen className="w-4 h-4" />
+                    Sentence Rewriting
+                </button>
+                <button
+                    onClick={() => setActiveTab('rewriting-history')}
+                    className={`px-4 py-2 font-medium transition-colors flex items-center gap-2 whitespace-nowrap ${
+                        activeTab === 'rewriting-history'
+                            ? 'text-indigo-600 border-b-2 border-indigo-600'
+                            : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
+                    }`}
+                >
+                    <History className="w-4 h-4" />
+                    Rewriting History
                 </button>
             </div>
 
@@ -108,6 +132,14 @@ export function WritingContainer({ userId, languageId }: WritingContainerProps) 
 
             {activeTab === 'history' && (
                 <WritingHistory userId={userId} />
+            )}
+
+            {activeTab === 'rewriting' && (
+                <RewritingContainer userId={userId} languageId={languageId} />
+            )}
+
+            {activeTab === 'rewriting-history' && (
+                <RewritingHistory userId={userId} />
             )}
         </div>
     );

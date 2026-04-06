@@ -46,14 +46,15 @@ export function LoginForm() {
 
             if (error) {
                 toast.error(getAuthErrorMessage(error.message));
+                setIsLoading(false);
                 return;
             }
 
             toast.success('Đăng nhập thành công!');
+            // Keep loading state true while redirecting
             router.replace('/dashboard');
         } catch (error) {
             toast.error('Có lỗi xảy ra. Vui lòng thử lại.');
-        } finally {
             setIsLoading(false);
         }
     };
